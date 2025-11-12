@@ -32,35 +32,30 @@ function rememberMyFilms() {
 }
 rememberMyFilms();
 
-
 function detectPersonalLevel() {
-    if (personalMovieDB.count < 10) {
-  console.log("You've watched quite a few films");
-} else if (personalMovieDB.count >= 10 && personalMovieDB.count < 30) {
-  console.log("You are a classic viewer");
-} else if (personalMovieDB.count >= 30) {
-  console.log("You are a movie buff");
-} else {
-  console.log("An error occurred");
-}
+  if (personalMovieDB.count < 10) {
+    console.log("You've watched quite a few films");
+  } else if (personalMovieDB.count >= 10 && personalMovieDB.count < 30) {
+    console.log("You are a classic viewer");
+  } else if (personalMovieDB.count >= 30) {
+    console.log("You are a movie buff");
+  } else {
+    console.log("An error occurred");
+  }
 }
 detectPersonalLevel();
 
-
-
-
-
-function showMyDB (hidden) {
-    if (!hidden){
-        console.log (personalMovieDB)
-    }
-    return personalMovieDB
+function showMyDB(hidden) {
+  if (!hidden) {
+    console.log(personalMovieDB);
+  }
+  return personalMovieDB;
 }
-showMyDB (personalMovieDB.privat); 
-
-
+showMyDB(personalMovieDB.privat);
 
 function writeYourGenres() {
-    for ( let i = 1; i <= 3; i++) {
-      
-    } 
+  for (let i = 1; i <= 3; i++) {
+    const genere = prompt("Ваш любимий жанр под номером ${i}");
+    personalMovieDB.genere[i - 1] = genre;
+  }
+}
